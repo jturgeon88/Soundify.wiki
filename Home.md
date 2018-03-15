@@ -2,7 +2,7 @@ Welcome to the Soundify wiki!
 
 # Soundify Design Documents
 
-* MVP List
++ [MVP List](mvp-list)
 * Component Hierarchy and Wireframes
 * Sample State
 * Routes

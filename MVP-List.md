@@ -4,9 +4,9 @@ Soundify, a Spotify clone, is a digital music streaming application that gives u
 
 ### 1. Hosting on Heroku (1 day)
 ### 2. New account creation, login, and guest/demo login (3 days) 
-### 3. Songs/Playlists (4 days)
+### 3. Your Music (4 days)
 * Users can create, view, edit and destroy playlists
-* Users can view individual songs and add them to playlists
+* Users can view individual songs and add them to playlists or play them
 ### 4. Search (3 days)
 * Users can search for specific songs or artists
 ### 5. Continuous Play (4 days)

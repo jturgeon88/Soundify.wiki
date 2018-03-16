@@ -2,9 +2,40 @@
 ## Functional Component Hierarchy
 * Root
   * App
-    * LeftSideBar/MainNav
+    * LeftSideBar
     * MainPage
-    * MusicBar/Footer
-    * RightSideBar/FriendActivity
+    * MusicBar
+    * FriendActivity
+
+## LeftSideBar
+* LeftSideBar
+  * Components:
+    * SearchBarContainer + SearchBar
+    * LinksContainer + Links
+
+## MainPage
+* MainPage
+  * NavBar
+    * Components:
+      * HeaderLinksContainer + HeaderLinks
+      * NewPlaylistContainer + NewPlaylist
+
+  * Body
+    * Components:
+      * MainContentContainer + MainContent
+
+## FriendsActivity
+* FriendsActivity
+  * Components:
+    * FriendsListContainer + FriendsList
+    * FindFriendsContainer + FindFriends
+
+## MusicBar
+* MusicBar
+  * Components:
+    * DisplayInfoContainer + DisplayInfo
+    * PlayBarContainer + PlayBar
+    * Volume
+
 
     

@@ -2,4 +2,9 @@
 ## Functional Component Hierarchy
 * Root
   * App
-    * To be continueeeedd..
+    * LeftSideBar/MainNav
+    * MainPage
+    * MusicBar/Footer
+    * RightSideBar/FriendActivity
+
+    

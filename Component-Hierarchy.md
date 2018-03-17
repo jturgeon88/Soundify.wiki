@@ -13,6 +13,19 @@
     * SearchBarContainer + SearchBar
     * LinksContainer + Links
 
+## FriendsActivity
+* FriendsActivity
+  * Components:
+    * FriendsListContainer + FriendsList
+    * FindFriendsContainer + FindFriends
+
+### MusicBar
+* MusicBar
+  * Components:
+    * DisplayInfoContainer + DisplayInfo
+    * PlayBarContainer + PlayBar
+    * Volume
+
 ## MainPage
 * MainPage
   * NavBar
@@ -23,19 +36,6 @@
   * Body
     * Components:
       * MainContentContainer + MainContent
-
-## FriendsActivity
-* FriendsActivity
-  * Components:
-    * FriendsListContainer + FriendsList
-    * FindFriendsContainer + FindFriends
-
-## MusicBar
-* MusicBar
-  * Components:
-    * DisplayInfoContainer + DisplayInfo
-    * PlayBarContainer + PlayBar
-    * Volume
 
 
     

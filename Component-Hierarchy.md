@@ -58,3 +58,5 @@
   * Components:
     * `PlaylistsIndexItem`
       * State: `playlists[:id]`
+
+![playlists](https://github.com/jturgeon88/Soundify/blob/master/images/04-YourMusic%20-%20Playlists.jpg)

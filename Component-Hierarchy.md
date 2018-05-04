@@ -4,8 +4,9 @@
   * `App`
     * `Session`
     * `LeftNav`
-    * `MainPage`
     * `MusicBar`
+    * `MainPage`
+
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
@@ -14,7 +15,11 @@
 
 ![session form](https://github.com/jturgeon88/Soundify/blob/master/images/10-SessionForm.jpg)
 
-### `MusicBar`
+## LeftNav
+* `SessionButtonsContainer` + `SessionButtons`
+  * State: `session`
+
+## MusicBar
 * `MusicBar`
   * Components:
     * `NowPlayingContainer` + `NowPlaying`
@@ -27,17 +32,21 @@
   * `NewPlaylistContainer`
 
 * `FeaturedIndexContainer` + `FeaturedIndex`
-  * Route: 
-  * State: 
+  * Route: `/#/browse/featured`
+  * State: `playlists`, `artists`
   * Components:
     * `FeaturedIndexItem`
-      * State: `playlists`, `artists`
-    * `FeaturedCategoryRow`
-      * State: 
+      * State: `playlists[:id]`, `artists[:id]`
 
 ![Featured](https://github.com/jturgeon88/Soundify/blob/master/images/01-Home%20-%20Featured.jpg)
 
-* `GenresIndexContainer`
+* `GenresIndexContainer` + `GenresIndex
+  * Route: `/#/browse/genres`
+  * State: `genres`
+  * Components:
+    * GenresIndexItem`
+      * State: `genres[:id]`
 
+![Genres](https://github.com/jturgeon88/Soundify/blob/master/images/02-Home%20-%20Genres.jpg)
 
     

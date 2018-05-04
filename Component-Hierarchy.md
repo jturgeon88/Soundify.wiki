@@ -29,7 +29,6 @@
 
 ## Home
 * `HeaderNavContainer` + `HeaderNav`
-  * `NewPlaylistContainer`
 
 * `FeaturedIndexContainer` + `FeaturedIndex`
   * Route: `/#/browse/featured`
@@ -44,9 +43,18 @@
   * Route: `/#/browse/genres`
   * State: `genres`
   * Components:
-    * GenresIndexItem`
+    * `GenresIndexItem`
       * State: `genres[:id]`
 
 ![Genres](https://github.com/jturgeon88/Soundify/blob/master/images/02-Home%20-%20Genres.jpg)
 
-    
+## Your Music
+* `HeaderNavContainer` + `HeaderNav`
+  * `NewPlaylistContainer`
+
+* `PlaylistsIndexContainer` + `PlaylistsIndex`
+  * Route: `/#/collection/playlists`
+  * State: `playlists`
+  * Components:
+    * `PlaylistsIndexItem`
+      * State: `playlists[:id]`

@@ -14,29 +14,30 @@
 
 ![session form](https://github.com/jturgeon88/Soundify/blob/master/images/10-SessionForm.jpg)
 
-## FriendsActivity
-* FriendsActivity
+### `MusicBar`
+* `MusicBar`
   * Components:
-    * FriendsListContainer + FriendsList
-    * FindFriendsContainer + FindFriends
+    * `NowPlayingContainer` + `NowPlaying`
+    * `PlayBarContainer` + `PlayBar`
 
-### MusicBar
-* MusicBar
+**NOTE**: The following components are rendered inside `MainPage`
+
+## Home
+* `HeaderNavContainer` + `HeaderNav`
+  * `NewPlaylistContainer`
+
+* `FeaturedIndexContainer` + `FeaturedIndex`
+  * Route: 
+  * State: 
   * Components:
-    * DisplayInfoContainer + DisplayInfo
-    * PlayBarContainer + PlayBar
-    * Volume
+    * `FeaturedIndexItem`
+      * State: `playlists`, `artists`
+    * `FeaturedCategoryRow`
+      * State: 
 
-## MainPage
-* MainPage
-  * NavBar
-    * Components:
-      * HeaderLinksContainer + HeaderLinks
-      * NewPlaylistContainer + NewPlaylist
+![Featured](https://github.com/jturgeon88/Soundify/blob/master/images/01-Home%20-%20Featured.jpg)
 
-  * Body
-    * Components:
-      * MainContentContainer + MainContent
+* `GenresIndexContainer`
 
 
     

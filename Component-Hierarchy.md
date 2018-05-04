@@ -1,17 +1,15 @@
 # React Component Hierarchy with Wireframes
 ## Functional Component Hierarchy
-* Root
-  * App
-    * LeftSideBar
-    * MainPage
-    * MusicBar
-    * FriendActivity
+* `Root`
+  * `App`
+    * `Session`
+    * `LeftNav`
+    * `MainPage`
+    * `MusicBar`
 
-## LeftSideBar
-* LeftSideBar
-  * Components:
-    * SearchBarContainer + SearchBar
-    * LinksContainer + Links
+## Session
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` and `/#/signup`
 
 ## FriendsActivity
 * FriendsActivity

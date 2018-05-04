@@ -60,3 +60,12 @@
       * State: `playlists[:id]`
 
 ![playlists](https://github.com/jturgeon88/Soundify/blob/master/images/04-YourMusic%20-%20Playlists.jpg)
+
+* `SongsIndexContainer` + `SongsIndex`
+  * Route: `/#/collection/songs`
+  * State: `songs`
+  * Components:
+    * SongIndexItem
+      * State: `songs[:id]`
+
+![Songs](https://github.com/jturgeon88/Soundify/blob/master/images/06-YourMusic%20-%20Songs.jpg)

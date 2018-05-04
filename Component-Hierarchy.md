@@ -10,6 +10,9 @@
 ## Session
 * `SessionFormContainer` + `SessionForm`
   * Route: `/#/login` and `/#/signup`
+  * State: `errors.login`
+
+![session form](https://github.com/jturgeon88/Soundify/blob/master/images/10-SessionForm.jpg)
 
 ## FriendsActivity
 * FriendsActivity

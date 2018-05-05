@@ -89,4 +89,8 @@
   
 ![PlaylistShow](https://github.com/jturgeon88/Soundify/blob/master/images/08-PlaylistShow.jpg)
 
+* `NewPlaylistFormContainer` + `NewPlaylistForm`
+  * Route: `/#/collection/playlists/new` and `/#/collection/playlists/:playlistId/edit`
+  * State: `errors.newPlaylistForm`
 
+![New Playlist](https://github.com/jturgeon88/Soundify/blob/master/images/09-NewPlaylistForm.jpg)

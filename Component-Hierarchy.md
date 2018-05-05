@@ -35,6 +35,8 @@
     * `MusicSearchIndexItem`
     * State: none (will be made with separate ajax)
 
+![Search](https://github.com/jturgeon88/Soundify/blob/master/images/07-Search.jpg)
+
 ## Home
 * `HeaderNavContainer` + `HeaderNav`
 

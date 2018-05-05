@@ -27,6 +27,14 @@
 
 **NOTE**: The following components are rendered inside `MainPage`
 
+## MusicSearch
+* `MusicSearchIndexContainer` + `MusicSearchIndex`
+  * Routes: `/#/search/results`
+  * State: `ui`
+  * Components: 
+    * `MusicSearchIndexItem`
+    * State: none (will be made with separate ajax)
+
 ## Home
 * `HeaderNavContainer` + `HeaderNav`
 

@@ -21,6 +21,7 @@
 
 ## MusicBar
 * `MusicBar`
+  * State: `songs[:id]`
   * Components:
     * `NowPlayingContainer` + `NowPlaying`
     * `PlayBarContainer` + `PlayBar`

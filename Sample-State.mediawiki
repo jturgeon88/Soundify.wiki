@@ -1,6 +1,6 @@
 # Sample State
 
-`{
+{
   entities: {
     songs: {
       1: {
@@ -75,4 +75,3 @@
   },
   session: { id: 57 }
 }
-`

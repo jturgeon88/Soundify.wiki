@@ -1,5 +1,5 @@
 # Sample State
-
+```javascript
     {
       entities: {
         songs: {
@@ -75,3 +75,4 @@
       },
       session: { id: 57 }
     }
+```

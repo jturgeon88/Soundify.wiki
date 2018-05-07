@@ -74,4 +74,5 @@
     playlistForm: ["Playlist title cannot be blank"]
   },
   session: { id: 57 }
-}`
+}
+`

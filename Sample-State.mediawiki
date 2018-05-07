@@ -1,6 +1,6 @@
 # Sample State
 
-{
+
   entities: {
     songs: {
       1: {
@@ -74,4 +74,3 @@
     playlistForm: ["Playlist title cannot be blank"]
   },
   session: { id: 57 }
-}

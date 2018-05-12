@@ -37,15 +37,15 @@
 * `/` - splash page
 * `/login`
 * `/signup`
-* `/playlists`
-* `/playlists/new`
-* `/playlists/:playlistId`
-* `/playlist/:playlistId/edit`
-* `/songs`
-* `/featured`
-* `/genres`
-* `/genres/:genreId`
-* `/artists`
-* `/artists/genreId`
-* `/search`
-* `/search/results`
+* `/featured` - home page
+* `/playlists` - playlists index page
+* `/playlists/new` - create a playlist
+* `/playlists/:playlistId` - playlist show page
+* `/playlist/:playlistId/edit` - update a playlist
+* `/songs` - songs index page
+* `/genres` - genres index page
+* `/genres/:genreId` - genre show page
+* `/artists` - artists index page
+* `/artists/genreId` - artist show page
+* `/search` - search form
+* `/search/results` - search results index page

@@ -28,6 +28,10 @@
 * `GET /api/artists` - returns relevant artists (filtered by data/params)
 * `GET /api/artists/:id` - returns artist
 
+### `playlist_adds`
+* `POST /api/playlists/:playlistId/adds`
+* `DELETE /api/playlists/:playlistId/adds`
+
 ## Frontend Routes
 
 * `/` - splash page

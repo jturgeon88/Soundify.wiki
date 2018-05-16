@@ -54,16 +54,6 @@
         id: 2,
         username: "devtron3000"
       }
-    },
-    genres: {
-      1: {
-        id: 1,
-        title: "Blues"
-      },
-      2: {
-        id: 2,
-        title: "Rock"
-      }
     }
   },
   ui: {

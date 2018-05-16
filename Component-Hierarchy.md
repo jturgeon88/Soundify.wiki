@@ -38,27 +38,6 @@
 
 ![Search](https://github.com/jturgeon88/Soundify/blob/master/images/07-Search.jpg)
 
-## Home
-* `HeaderNavContainer` + `HeaderNav`
-
-* `FeaturedIndexContainer` + `FeaturedIndex`
-  * Route: `/#/browse/featured`
-  * State: `playlists`, `artists`
-  * Components:
-    * `FeaturedIndexItem`
-      * State: `playlists[:id]`, `artists[:id]`
-
-![Featured](https://github.com/jturgeon88/Soundify/blob/master/images/01-Home%20-%20Featured.jpg)
-
-* `GenresIndexContainer` + `GenresIndex
-  * Route: `/#/browse/genres`
-  * State: `genres`
-  * Components:
-    * `GenresIndexItem`
-      * State: `genres[:id]`
-
-![Genres](https://github.com/jturgeon88/Soundify/blob/master/images/02-Home%20-%20Genres.jpg)
-
 ## Your Music
 * `HeaderNavContainer` + `HeaderNav`
   * `NewPlaylistContainer`

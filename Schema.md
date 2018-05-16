@@ -53,21 +53,3 @@
 | id  | integer  | not null, primary key |
 |  name	  |string|	not null|
 
-## `genres`
-| column name   | data type | details |
-| ------------- | ------------- | ------------ |
-| id  | integer  | not null, primary key |
- | title|	  string|	  not null|
-
-## `genre_connections`
-
-| column name   | data type | details |
-| ------------- | ------------- | ------------ |
-| id  | integer  | not null, primary key |
-|  playlist_id|	  integer|	  not null, foreign key, indexed|
-|  genre_id|	  integer|	  not null, foreign key (references genres), indexed|
-
-* `playlist_id` references `playlists`
-* `genre_id` references `genres`
-* index on `:playlist_id, unique: true`
-* index on `:genre_id, unique: true`
